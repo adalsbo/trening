@@ -1,8 +1,8 @@
 {
  "laga": "2026-11-15",
  "blokk": {
-  "start": "2026-11-23",
-  "slutt": "2026-12-20"
+  "start": "2026-12-21",
+  "slutt": "2027-01-17"
  },
  "manual": {
   "min": 2,
@@ -139,12 +139,37 @@
      "video": "facepull"
     },
     {
+     "id": "atle-A-5-seteloft-pa-eitt-bein",
+     "okt": "A",
+     "nr": 5,
+     "namn": "Seteløft på eitt bein",
+     "gruppe": null,
+     "status": "Bytt frå seteløft med manual (22 kg × 20 var på taket)",
+     "korleis": "Rygg mot benk eller sofa, eitt bein i golvet, det andre løfta. Press hofta opp med hælen, klem setet, hald 2 s på toppen, senk kontrollert.",
+     "settRep": "3 × 10–12 per bein",
+     "sets": 3,
+     "setsMin": 3,
+     "repMin": 10,
+     "repMax": 12,
+     "unit": "rep",
+     "perSide": true,
+     "startKgTekst": "Kroppsvekt",
+     "type": "kroppsvekt",
+     "startKg": null,
+     "lett": "Vanleg seteløft med begge bein",
+     "pauseTekst": "60 s",
+     "pauseSek": 60,
+     "merknad": "Hald hofta i vater. Stopp når hofta er i linje – ikkje svai i korsryggen.",
+     "atvaring": false,
+     "video": "seteloft_benk_eittbein"
+    },
+    {
      "id": "atle-A-5-seteloft-med-manual-pa-hofta",
      "okt": "A",
      "nr": 5,
      "namn": "Seteløft med manual på hofta",
      "gruppe": null,
-     "status": "Oppgradert frå «Seteløft» (15×6 på eitt bein)",
+     "status": "Erstatta av seteløft på eitt bein denne blokka",
      "korleis": "Rygg på golvet (eller skuldrene mot benken), manual på hofta. Løft med setet til rett linje, 1 s pause, senk sakte.",
      "settRep": "3 × 10–12",
      "sets": 3,
@@ -163,7 +188,8 @@
      "pauseSek": 60,
      "merknad": "Stopp når hofta er i linje – ikkje svai i korsryggen øvst.",
      "atvaring": false,
-     "video": "seteloft_manual"
+     "video": "seteloft_manual",
+     "inaktiv": true
     },
     {
      "id": "atle-A-6-bird-dog-kryssloft-pa-alle-fire",
@@ -244,12 +270,39 @@
      "inaktiv": true
     },
     {
+     "id": "atle-B-1-step-up-pa-benk-med-manualar",
+     "okt": "B",
+     "nr": 1,
+     "namn": "Step-up på benk med manualar",
+     "gruppe": null,
+     "status": "Bytt frå bakoverutfall (stod stille på 9 kg × 8)",
+     "korleis": "Heile foten på benken, trø opp med framre bein utan å sparke frå med bakre, rett deg opp, gå sakte ned.",
+     "settRep": "3 × 8–10 per bein",
+     "sets": 3,
+     "setsMin": 3,
+     "repMin": 8,
+     "repMax": 10,
+     "unit": "rep",
+     "perSide": true,
+     "startKgTekst": "2 × 9 kg",
+     "type": "manual",
+     "startKg": 9.0,
+     "targetKg": 9.0,
+     "twoDumbbells": true,
+     "lett": "Utan vekt eller lågare steg",
+     "pauseTekst": "90 s",
+     "pauseSek": 90,
+     "merknad": "Benken må stå støtt. Overkroppen lang.",
+     "atvaring": false,
+     "video": "stepup_manual"
+    },
+    {
      "id": "atle-B-1-bakoverutfall-med-manualar",
      "okt": "B",
      "nr": 1,
      "namn": "Bakoverutfall med manualar",
      "gruppe": null,
-     "status": "Behalde og oppgradert frå «Bakoverutfall ved stol» (10×3 utan støtte)",
+     "status": "Erstatta av step-up på benk med manualar denne blokka",
      "korleis": "Manualar langs sida. Steg bak, framkne over midtfoten, overkropp oppreist. Press opp gjennom framfoten.",
      "settRep": "3 × 8–10 per bein",
      "sets": 3,
@@ -268,7 +321,8 @@
      "pauseSek": 90,
      "merknad": "Vekta i hendene, ikkje på skuldrene.",
      "atvaring": false,
-     "video": "utfall"
+     "video": "utfall",
+     "inaktiv": true
     },
     {
      "id": "atle-B-2-sitjande-roing-med-strikk",
@@ -450,6 +504,33 @@
      "merknad": "Stopp settet om ryggen kjennest.",
      "atvaring": false,
      "video": "planke"
+    },
+    {
+     "id": "atle-B-9-hammercurl-valfri",
+     "okt": "B",
+     "nr": 9,
+     "namn": "Hammercurl (valfri)",
+     "gruppe": null,
+     "status": "Ny, valfri",
+     "korleis": "Stå eller sit med ryggstø, tomlane peikar opp, olbogane inntil kroppen, bøy armane og senk sakte utan å svinge.",
+     "settRep": "2 × 10–12",
+     "sets": 2,
+     "setsMin": 2,
+     "repMin": 10,
+     "repMax": 12,
+     "unit": "rep",
+     "perSide": false,
+     "startKgTekst": "2 × 9 kg",
+     "type": "manual",
+     "startKg": 9.0,
+     "targetKg": 9.0,
+     "twoDumbbells": true,
+     "lett": "Lettare manualar eller strikk-curl",
+     "pauseTekst": "60 s",
+     "pauseSek": 60,
+     "merknad": "Hopp over om det gjer vondt framme i skuldra, og spør legen først sidan skuldra er betent.",
+     "atvaring": false,
+     "video": "hammercurl"
     }
    ],
    "notat": [
@@ -570,12 +651,37 @@
      "video": "veggengel"
     },
     {
+     "id": "audny-A-5-armhevingar-mot-benk",
+     "okt": "A",
+     "nr": 5,
+     "namn": "Armhevingar mot benk",
+     "gruppe": "Press",
+     "status": "Bytt frå manual-benkpress for variasjon (trekk før press gjeld framleis)",
+     "korleis": "Hendene på kanten av benken (eller kjøkkenbenken for lettare), kroppen rett som ei planke, senk brystet mot kanten og press opp; olbogane ca. 45° ut.",
+     "settRep": "2 × 8–12",
+     "sets": 2,
+     "setsMin": 2,
+     "repMin": 8,
+     "repMax": 12,
+     "unit": "rep",
+     "perSide": false,
+     "startKgTekst": "Kroppsvekt",
+     "type": "kroppsvekt",
+     "startKg": null,
+     "lett": "Høgare flate (vegg eller kjøkkenbenk)",
+     "pauseTekst": "60 s",
+     "pauseSek": 60,
+     "merknad": "Press etter trekk, og færre sett enn roinga (som før).",
+     "atvaring": false,
+     "video": "armheving_benk"
+    },
+    {
      "id": "audny-A-5-manual-benkpress-etter-trekk",
      "okt": "A",
      "nr": 5,
      "namn": "Manual-benkpress (etter trekk)",
      "gruppe": "Press",
-     "status": "Bli på 7,5 kg (trekk før press)",
+     "status": "Erstatta av armhevingar mot benk denne blokka",
      "korleis": "Rygg på benken, senk lette manualar til brysthøgd og press opp.",
      "settRep": "2 × 10–12",
      "sets": 2,
@@ -594,7 +700,8 @@
      "pauseSek": 60,
      "merknad": "Press etter trekk, og færre sett enn roinga (som før). Bli på 7,5 kg – trekk før press.",
      "atvaring": false,
-     "video": "benkpress"
+     "video": "benkpress",
+     "inaktiv": true
     },
     {
      "id": "audny-A-6-seteloft",
@@ -1624,6 +1731,298 @@
    "atle": "Kvile eller 8 min mjuk mobilitet",
    "audny": "8–10 min haldning: veggengel, dørkarm",
    "tid": "0–15 min"
+  },
+  {
+   "dato": "2026-12-21",
+   "vekedag": "Måndag",
+   "veke": 1,
+   "type": "Styrke",
+   "okt": "A",
+   "atle": "Økt A (sjå «Atle – økter»)",
+   "audny": "Økt A (sjå «Audny – økter»)",
+   "tid": "50–60 min",
+   "oktNr": 1
+  },
+  {
+   "dato": "2026-12-22",
+   "vekedag": "Tysdag",
+   "veke": 1,
+   "type": "Gåtur",
+   "okt": null,
+   "atle": "Gange 30–45 min, gjerne motbakke",
+   "audny": "Gange 20–35 min, oppreist bryst, gjerne stavar",
+   "tid": "20–60 min"
+  },
+  {
+   "dato": "2026-12-23",
+   "vekedag": "Onsdag",
+   "veke": 1,
+   "type": "Styrke",
+   "okt": "B",
+   "atle": "Økt B (sjå «Atle – økter»)",
+   "audny": "Økt B (sjå «Audny – økter»)",
+   "tid": "50–60 min",
+   "oktNr": 2
+  },
+  {
+   "dato": "2026-12-24",
+   "vekedag": "Torsdag",
+   "veke": 1,
+   "type": "Gåtur",
+   "okt": null,
+   "atle": "Gange 30–45 min, gjerne motbakke",
+   "audny": "Gange 20–35 min, oppreist bryst, gjerne stavar",
+   "tid": "20–60 min"
+  },
+  {
+   "dato": "2026-12-25",
+   "vekedag": "Fredag",
+   "veke": 1,
+   "type": "Styrke",
+   "okt": "A",
+   "atle": "Økt A (sjå «Atle – økter»)",
+   "audny": "Økt A (sjå «Audny – økter»)",
+   "tid": "50–60 min",
+   "oktNr": 3
+  },
+  {
+   "dato": "2026-12-26",
+   "vekedag": "Laurdag",
+   "veke": 1,
+   "type": "Gåtur",
+   "okt": null,
+   "atle": "Lengre tur 45–60 min om forma er god",
+   "audny": "Gange 20–35 min, oppreist bryst, gjerne stavar",
+   "tid": "20–60 min"
+  },
+  {
+   "dato": "2026-12-27",
+   "vekedag": "Sundag",
+   "veke": 1,
+   "type": "Kvile",
+   "okt": null,
+   "atle": "Kvile eller 8 min mjuk mobilitet",
+   "audny": "8–10 min haldning: veggengel, dørkarm",
+   "tid": "0–15 min"
+  },
+  {
+   "dato": "2026-12-28",
+   "vekedag": "Måndag",
+   "veke": 2,
+   "type": "Styrke",
+   "okt": "B",
+   "atle": "Økt B (sjå «Atle – økter»)",
+   "audny": "Økt B (sjå «Audny – økter»)",
+   "tid": "50–60 min",
+   "oktNr": 4
+  },
+  {
+   "dato": "2026-12-29",
+   "vekedag": "Tysdag",
+   "veke": 2,
+   "type": "Gåtur",
+   "okt": null,
+   "atle": "Gange 30–45 min, gjerne motbakke",
+   "audny": "Gange 20–35 min, oppreist bryst, gjerne stavar",
+   "tid": "20–60 min"
+  },
+  {
+   "dato": "2026-12-30",
+   "vekedag": "Onsdag",
+   "veke": 2,
+   "type": "Styrke",
+   "okt": "A",
+   "atle": "Økt A (sjå «Atle – økter»)",
+   "audny": "Økt A (sjå «Audny – økter»)",
+   "tid": "50–60 min",
+   "oktNr": 5
+  },
+  {
+   "dato": "2026-12-31",
+   "vekedag": "Torsdag",
+   "veke": 2,
+   "type": "Gåtur",
+   "okt": null,
+   "atle": "Gange 30–45 min, gjerne motbakke",
+   "audny": "Gange 20–35 min, oppreist bryst, gjerne stavar",
+   "tid": "20–60 min"
+  },
+  {
+   "dato": "2027-01-01",
+   "vekedag": "Fredag",
+   "veke": 2,
+   "type": "Styrke",
+   "okt": "B",
+   "atle": "Økt B (sjå «Atle – økter»)",
+   "audny": "Økt B (sjå «Audny – økter»)",
+   "tid": "50–60 min",
+   "oktNr": 6
+  },
+  {
+   "dato": "2027-01-02",
+   "vekedag": "Laurdag",
+   "veke": 2,
+   "type": "Gåtur",
+   "okt": null,
+   "atle": "Lengre tur 45–60 min om forma er god",
+   "audny": "Gange 20–35 min, oppreist bryst, gjerne stavar",
+   "tid": "20–60 min"
+  },
+  {
+   "dato": "2027-01-03",
+   "vekedag": "Sundag",
+   "veke": 2,
+   "type": "Kvile",
+   "okt": null,
+   "atle": "Kvile eller 8 min mjuk mobilitet",
+   "audny": "8–10 min haldning: veggengel, dørkarm",
+   "tid": "0–15 min"
+  },
+  {
+   "dato": "2027-01-04",
+   "vekedag": "Måndag",
+   "veke": 3,
+   "type": "Styrke",
+   "okt": "A",
+   "atle": "Økt A (sjå «Atle – økter»)",
+   "audny": "Økt A (sjå «Audny – økter»)",
+   "tid": "50–60 min",
+   "oktNr": 7
+  },
+  {
+   "dato": "2027-01-05",
+   "vekedag": "Tysdag",
+   "veke": 3,
+   "type": "Gåtur",
+   "okt": null,
+   "atle": "Gange 30–45 min, gjerne motbakke",
+   "audny": "Gange 20–35 min, oppreist bryst, gjerne stavar",
+   "tid": "20–60 min"
+  },
+  {
+   "dato": "2027-01-06",
+   "vekedag": "Onsdag",
+   "veke": 3,
+   "type": "Styrke",
+   "okt": "B",
+   "atle": "Økt B (sjå «Atle – økter»)",
+   "audny": "Økt B (sjå «Audny – økter»)",
+   "tid": "50–60 min",
+   "oktNr": 8
+  },
+  {
+   "dato": "2027-01-07",
+   "vekedag": "Torsdag",
+   "veke": 3,
+   "type": "Gåtur",
+   "okt": null,
+   "atle": "Gange 30–45 min, gjerne motbakke",
+   "audny": "Gange 20–35 min, oppreist bryst, gjerne stavar",
+   "tid": "20–60 min"
+  },
+  {
+   "dato": "2027-01-08",
+   "vekedag": "Fredag",
+   "veke": 3,
+   "type": "Styrke",
+   "okt": "A",
+   "atle": "Økt A (sjå «Atle – økter»)",
+   "audny": "Økt A (sjå «Audny – økter»)",
+   "tid": "50–60 min",
+   "oktNr": 9
+  },
+  {
+   "dato": "2027-01-09",
+   "vekedag": "Laurdag",
+   "veke": 3,
+   "type": "Gåtur",
+   "okt": null,
+   "atle": "Lengre tur 45–60 min om forma er god",
+   "audny": "Gange 20–35 min, oppreist bryst, gjerne stavar",
+   "tid": "20–60 min"
+  },
+  {
+   "dato": "2027-01-10",
+   "vekedag": "Sundag",
+   "veke": 3,
+   "type": "Kvile",
+   "okt": null,
+   "atle": "Kvile eller 8 min mjuk mobilitet",
+   "audny": "8–10 min haldning: veggengel, dørkarm",
+   "tid": "0–15 min"
+  },
+  {
+   "dato": "2027-01-11",
+   "vekedag": "Måndag",
+   "veke": 4,
+   "type": "Styrke",
+   "okt": "B",
+   "atle": "Økt B (sjå «Atle – økter»)",
+   "audny": "Økt B (sjå «Audny – økter»)",
+   "tid": "50–60 min",
+   "oktNr": 10
+  },
+  {
+   "dato": "2027-01-12",
+   "vekedag": "Tysdag",
+   "veke": 4,
+   "type": "Gåtur",
+   "okt": null,
+   "atle": "Gange 30–45 min, gjerne motbakke",
+   "audny": "Gange 20–35 min, oppreist bryst, gjerne stavar",
+   "tid": "20–60 min"
+  },
+  {
+   "dato": "2027-01-13",
+   "vekedag": "Onsdag",
+   "veke": 4,
+   "type": "Styrke",
+   "okt": "A",
+   "atle": "Økt A (sjå «Atle – økter»)",
+   "audny": "Økt A (sjå «Audny – økter»)",
+   "tid": "50–60 min",
+   "oktNr": 11
+  },
+  {
+   "dato": "2027-01-14",
+   "vekedag": "Torsdag",
+   "veke": 4,
+   "type": "Gåtur",
+   "okt": null,
+   "atle": "Gange 30–45 min, gjerne motbakke",
+   "audny": "Gange 20–35 min, oppreist bryst, gjerne stavar",
+   "tid": "20–60 min"
+  },
+  {
+   "dato": "2027-01-15",
+   "vekedag": "Fredag",
+   "veke": 4,
+   "type": "Styrke",
+   "okt": "B",
+   "atle": "Økt B (sjå «Atle – økter»)",
+   "audny": "Økt B (sjå «Audny – økter»)",
+   "tid": "50–60 min",
+   "oktNr": 12
+  },
+  {
+   "dato": "2027-01-16",
+   "vekedag": "Laurdag",
+   "veke": 4,
+   "type": "Gåtur",
+   "okt": null,
+   "atle": "Lengre tur 45–60 min om forma er god",
+   "audny": "Gange 20–35 min, oppreist bryst, gjerne stavar",
+   "tid": "20–60 min"
+  },
+  {
+   "dato": "2027-01-17",
+   "vekedag": "Sundag",
+   "veke": 4,
+   "type": "Kvile",
+   "okt": null,
+   "atle": "Kvile eller 8 min mjuk mobilitet",
+   "audny": "8–10 min haldning: veggengel, dørkarm",
+   "tid": "0–15 min"
   }
  ],
  "progresjon": [
@@ -2112,6 +2511,62 @@
    "reserveTittel": "Wall calf stretch for calf pain",
    "reserveKjelde": "The Running PTs",
    "merknad": null
+  },
+  {
+   "id": "seteloft_benk_eittbein",
+   "namn": "Seteløft på eitt bein",
+   "gjeld": "Atle",
+   "teknikk": "Rygg mot kanten av benk eller sofa, eitt bein i golvet og det andre løfta. Press hofta opp med hælen, klem setet, hald 2 s på toppen og senk kontrollert. Hofta skal vere i vater.",
+   "feil": "Hofta sig på eine sida, svai i korsryggen, dyttar frå tærne i staden for hælen.",
+   "videoUrl": "https://www.youtube.com/watch?v=z9qjK_v105U",
+   "videoTittel": "Single Leg Hip Thrust | Exercise Technique Library",
+   "kjelde": "Dr. Jacob Goodin (professor i kinesiologi, CSCS)",
+   "reserveUrl": "https://www.youtube.com/watch?v=A3UDYfDdfxE",
+   "reserveTittel": "How to Perform: Single Leg Hip Thrusts",
+   "reserveKjelde": "GoTherex (fysioterapi)",
+   "merknad": "Rygg mot benk, som i programmet. Lett-variant: vanleg seteløft med begge bein."
+  },
+  {
+   "id": "stepup_manual",
+   "namn": "Step-up på benk med manualar",
+   "gjeld": "Atle",
+   "teknikk": "Heile foten på benken, manualar langs sida. Trø opp med framre bein utan å sparke frå med bakre, overkroppen lang, gå sakte ned.",
+   "feil": "Sparkar frå med bakre bein, kneet fell inn, benken står laust.",
+   "videoUrl": "https://www.youtube.com/watch?v=DxUNi119Qzs",
+   "videoTittel": "How To Do A Dumbbell Step Up",
+   "kjelde": "PureGym",
+   "reserveUrl": "https://www.youtube.com/watch?v=wfhXnLILqdk",
+   "reserveTittel": "Step Up Exercise | Osteoarthritis Physiotherapy",
+   "reserveKjelde": "Cornerstone Physiotherapy",
+   "merknad": "Hovudvideo med manualar. Reservevideoen er utan vekt. Benken må stå støtt."
+  },
+  {
+   "id": "armheving_benk",
+   "namn": "Armhevingar mot benk",
+   "gjeld": "Audny",
+   "teknikk": "Hendene på kanten av benken, kroppen rett som ei planke. Senk brystet mot kanten og press opp, olbogane ca. 45° ut.",
+   "feil": "Hofta sig, olbogane rett ut til sida, hovudet fell fram.",
+   "videoUrl": "https://www.youtube.com/watch?v=0JUrOH--Kdk",
+   "videoTittel": "How to do an Incline Push-Up | Proper Form & Technique | NASM",
+   "kjelde": "NASM (National Academy of Sports Medicine)",
+   "reserveUrl": "https://www.youtube.com/watch?v=GzZwCXMOuYU",
+   "reserveTittel": "How To Properly Do A Push-Up On A Table - Strength Exercises - Wellen",
+   "reserveKjelde": "Wellen",
+   "merknad": "Hovudvideo mot benk. Reservevideoen er mot bord eller kjøkkenbenk, som er lettare."
+  },
+  {
+   "id": "hammercurl",
+   "namn": "Hammercurl",
+   "gjeld": "Atle (valfri)",
+   "teknikk": "Stå eller sit med ryggstø. Tomlane peikar opp, olbogane inntil kroppen. Bøy armane og senk sakte utan å svinge.",
+   "feil": "Svingar med ryggen, olbogane glir fram, bøyer handledda.",
+   "videoUrl": "https://www.youtube.com/watch?v=CFBZ4jN1CMI",
+   "videoTittel": "How to do a Dumbbell Hammer Curl",
+   "kjelde": "NASM (National Academy of Sports Medicine)",
+   "reserveUrl": "https://www.youtube.com/watch?v=zC3nLlEvin4",
+   "reserveTittel": "How To: Dumbbell Hammer Curl",
+   "reserveKjelde": "ScottHermanFitness",
+   "merknad": "Du kan stå eller sitje med ryggstø. Hopp over om det gjer vondt framme i skuldra, og spør legen først."
   }
  ]
 }
