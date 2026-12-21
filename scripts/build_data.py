@@ -304,6 +304,36 @@ def juster_program(data):
     merk_inaktiv(ov, "atle-B-7-dead-bug", "Erstatta av ståande Pallof-press med strikk denne blokka")
 
     atle["notat"] = [n.replace("bird dog, sideplanke, dead bug", "bird dog, sideplanke, Pallof-press") for n in atle.get("notat", [])]
+
+    # v20: goblet-knebøy ut av nye A-økter, knebøy med manualar langs sida inn på A-1.
+    sett_inn_framfor(ov, "atle-A-1-goblet-kneboy-til-benk", {
+        "id": "atle-A-1-kneboy-med-manualar-langs-sida", "okt": "A", "nr": 1,
+        "namn": "Knebøy med manualar langs sida",
+        "gruppe": None, "status": "Ny – erstattar goblet-knebøy til benk denne blokka",
+        "korleis": "Éin manual i kvar hand langs sida, brystet stolt oppe. Set deg kontrollert ned mot benkhøgd, reis deg med vekt på hælane og pust jamnt ut på veg opp.",
+        "settRep": "3 × 8–12", "sets": 3, "setsMin": 3, "repMin": 8, "repMax": 12, "unit": "rep", "perSide": False,
+        "startKgTekst": "2 × 18 kg", "type": "manual", "startKg": 18.0, "targetKg": 18.0, "twoDumbbells": True,
+        "lett": "Lettare manualar (t.d. 2 × 12–14 kg) eller stol-knebøy utan vekt",
+        "pauseTekst": "90 s", "pauseSek": 90,
+        "merknad": "Ikkje hald pusten (skånar magebrokket). Kjenn etter at skulder og korsrygg kjennest greie ut; stopp ved ubehag.",
+        "atvaring": False, "video": "kneboy_manual_sida",
+    })
+    merk_inaktiv(ov, "atle-A-1-goblet-kneboy-til-benk", "Erstatta av knebøy med manualar langs sida denne blokka")
+
+    guide = data.setdefault("guide", [])
+    if not any(g.get("id") == "kneboy_manual_sida" for g in guide):
+        guide.append({
+            "id": "kneboy_manual_sida", "namn": "Knebøy med manualar langs sida", "gjeld": "Atle",
+            "teknikk": "Éin manual i kvar hand langs sida, brystet stolt oppe. Set deg kontrollert ned mot benkhøgd, reis deg med vekt på hælane og pust jamnt ut på veg opp. (Video: Manualar langs sida, som i programmet.)",
+            "feil": "Hald pusten, rund korsrygg, knea fell inn, hælane lettar.",
+            "videoUrl": "https://www.youtube.com/watch?v=v_c67Omje48",
+            "videoTittel": "How to Dumbbell Squat | Mike Hildebrandt",
+            "kjelde": "Bodybuilding.com",
+            "reserveUrl": "https://www.youtube.com/watch?v=SFBG-1c5bPI",
+            "reserveTittel": "Suitcase Squats with Dumbbells",
+            "reserveKjelde": "Body Basics",
+            "merknad": "Manualar langs sida, som i programmet. Gå ned mot benkhøgd, ikkje djupare enn at korsryggen held seg nøytral. Ikkje hald pusten.",
+        })
     return data
 
 data = juster_program(data)

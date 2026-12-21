@@ -33,12 +33,39 @@
    "malVekt": 73.5,
    "ovingar": [
     {
+     "id": "atle-A-1-kneboy-med-manualar-langs-sida",
+     "okt": "A",
+     "nr": 1,
+     "namn": "Knebøy med manualar langs sida",
+     "gruppe": null,
+     "status": "Ny – erstattar goblet-knebøy til benk denne blokka",
+     "korleis": "Éin manual i kvar hand langs sida, brystet stolt oppe. Set deg kontrollert ned mot benkhøgd, reis deg med vekt på hælane og pust jamnt ut på veg opp.",
+     "settRep": "3 × 8–12",
+     "sets": 3,
+     "setsMin": 3,
+     "repMin": 8,
+     "repMax": 12,
+     "unit": "rep",
+     "perSide": false,
+     "startKgTekst": "2 × 18 kg",
+     "type": "manual",
+     "startKg": 18.0,
+     "targetKg": 18.0,
+     "twoDumbbells": true,
+     "lett": "Lettare manualar (t.d. 2 × 12–14 kg) eller stol-knebøy utan vekt",
+     "pauseTekst": "90 s",
+     "pauseSek": 90,
+     "merknad": "Ikkje hald pusten (skånar magebrokket). Kjenn etter at skulder og korsrygg kjennest greie ut; stopp ved ubehag.",
+     "atvaring": false,
+     "video": "kneboy_manual_sida"
+    },
+    {
      "id": "atle-A-1-goblet-kneboy-til-benk",
      "okt": "A",
      "nr": 1,
      "namn": "Goblet-knebøy til benk",
      "gruppe": null,
-     "status": "Same vekt, 3 s ned (tempo) i staden for meir kg",
+     "status": "Erstatta av knebøy med manualar langs sida denne blokka",
      "korleis": "Manual inntil brystet, set deg kontrollert ned til benken/stolen, reis deg med vekt på hælane. Rygg lang heile vegen.",
      "settRep": "3 × 8–12",
      "sets": 3,
@@ -57,7 +84,8 @@
      "pauseSek": 90,
      "merknad": "Ned til benkhøgd – ikkje djupare enn at korsryggen held seg nøytral. Hald same vekt og bruk 3 sekund på veg ned (tempo) i staden for meir kg.",
      "atvaring": false,
-     "video": "goblet_benk"
+     "video": "goblet_benk",
+     "inaktiv": true
     },
     {
      "id": "atle-A-2-eittarms-manualroing-stotta-pa-benk",
@@ -2593,6 +2621,20 @@
    "reserveTittel": "How To: Dumbbell Hammer Curl",
    "reserveKjelde": "ScottHermanFitness",
    "merknad": "Du kan stå eller sitje med ryggstø. Hopp over om det gjer vondt framme i skuldra, og spør legen først."
+  },
+  {
+   "id": "kneboy_manual_sida",
+   "namn": "Knebøy med manualar langs sida",
+   "gjeld": "Atle",
+   "teknikk": "Éin manual i kvar hand langs sida, brystet stolt oppe. Set deg kontrollert ned mot benkhøgd, reis deg med vekt på hælane og pust jamnt ut på veg opp. (Video: Manualar langs sida, som i programmet.)",
+   "feil": "Hald pusten, rund korsrygg, knea fell inn, hælane lettar.",
+   "videoUrl": "https://www.youtube.com/watch?v=v_c67Omje48",
+   "videoTittel": "How to Dumbbell Squat | Mike Hildebrandt",
+   "kjelde": "Bodybuilding.com",
+   "reserveUrl": "https://www.youtube.com/watch?v=SFBG-1c5bPI",
+   "reserveTittel": "Suitcase Squats with Dumbbells",
+   "reserveKjelde": "Body Basics",
+   "merknad": "Manualar langs sida, som i programmet. Gå ned mot benkhøgd, ikkje djupare enn at korsryggen held seg nøytral. Ikkje hald pusten."
   }
  ]
 }
