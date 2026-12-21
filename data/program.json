@@ -456,12 +456,37 @@
      "video": "sideplanke"
     },
     {
+     "id": "atle-B-7-pallof-press-med-strikk",
+     "okt": "B",
+     "nr": 7,
+     "namn": "Ståande Pallof-press med strikk",
+     "gruppe": null,
+     "status": "Ny – erstattar dead bug denne blokka",
+     "korleis": "Stå sidelengs til feste for strikken, hald strikken inn mot brystet, press rett fram og hald 2 s utan å la overkroppen rotere, før tilbake kontrollert.",
+     "settRep": "3 × 10 per side",
+     "sets": 3,
+     "setsMin": 3,
+     "repMin": 10,
+     "repMax": 10,
+     "unit": "rep",
+     "perSide": true,
+     "startKgTekst": "Middels strikk",
+     "type": "strikk",
+     "startKg": null,
+     "lett": "Kortare eller lettare strikk, eller sitjande på benk",
+     "pauseTekst": "45–60 s",
+     "pauseSek": 60,
+     "merknad": "Trenar magen utan å belaste korsryggen.",
+     "atvaring": false,
+     "video": "pallof"
+    },
+    {
      "id": "atle-B-7-dead-bug",
      "okt": "B",
      "nr": 7,
      "namn": "Dead bug",
      "gruppe": null,
-     "status": "Ny – ryggvenleg kjerne",
+     "status": "Erstatta av ståande Pallof-press med strikk denne blokka",
      "korleis": "Rygg i golvet, armar og bein i lufta. Senk motsett arm og bein sakte medan korsryggen ligg stille mot golvet.",
      "settRep": "3 × 6–8 per side",
      "sets": 3,
@@ -478,7 +503,8 @@
      "pauseSek": 45,
      "merknad": "Ingen sit-ups/crunch – dette gjer jobben.",
      "atvaring": false,
-     "video": "deadbug"
+     "video": "deadbug",
+     "inaktiv": true
     },
     {
      "id": "atle-B-8-kort-planke-valfri",
@@ -513,9 +539,9 @@
      "gruppe": null,
      "status": "Ny, valfri",
      "korleis": "Stå eller sit med ryggstø, tomlane peikar opp, olbogane inntil kroppen, bøy armane og senk sakte utan å svinge.",
-     "settRep": "2 × 10–12",
-     "sets": 2,
-     "setsMin": 2,
+     "settRep": "3 × 10–12",
+     "sets": 3,
+     "setsMin": 3,
      "repMin": 10,
      "repMax": 12,
      "unit": "rep",
@@ -535,7 +561,7 @@
    ],
    "notat": [
     "Oppvarming 8–10 min (sjå «Oppvarming» øvst i økta) + avslutning 5 min: dørkarm-brysttøying 2 × 30 s, 10 veggenglar, rolig tøying av hofter og legger. Unngå djupe framoverbøyar i tøyinga.",
-    "Tidsplan: ca. 40–45 min styrke + oppvarming og avslutning = under 60 min. Kjerneøvingane (bird dog, sideplanke, dead bug) kan gjerast i pausane mellom tyngre sett for å spare tid.",
+    "Tidsplan: ca. 40–45 min styrke + oppvarming og avslutning = under 60 min. Kjerneøvingane (bird dog, sideplanke, Pallof-press) kan gjerast i pausane mellom tyngre sett for å spare tid.",
     "Video: klikk «Sjå video» for å opne ein kort demonstrasjon (YouTube, engelsk tale for dei fleste). Reservevideo finn du under «Øvingar»."
    ]
   },
