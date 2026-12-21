@@ -193,6 +193,120 @@ def fix(o):
     if isinstance(o, dict): return {k: fix(v) for k, v in o.items()}
     return o
 data = fix(data)
+
+def finn_oving(ovingar, oid):
+    for i, e in enumerate(ovingar):
+        if e.get("id") == oid:
+            return i, e
+    return None, None
+
+def merk_inaktiv(ovingar, oid, status):
+    """Hald id-en, men ta øvinga ut av nye økter så gamle loggar framleis opnar."""
+    _, e = finn_oving(ovingar, oid)
+    if not e:
+        return
+    e["status"] = status
+    e["inaktiv"] = True
+
+def sett_inn_framfor(ovingar, framfor_id, ny):
+    i, eksisterande = finn_oving(ovingar, ny["id"])
+    if eksisterande is not None:
+        ovingar[i] = ny
+        return
+    j, _ = finn_oving(ovingar, framfor_id)
+    if j is None:
+        ovingar.append(ny)
+    else:
+        ovingar.insert(j, ny)
+
+def juster_program(data):
+    """Øvingsbyte som ikkje ligg i arbeidsboka. Same innhald som data/program.json.
+    Kalender, blokk og Audny sine øvingar blir ikkje rørt her."""
+    atle = data["personar"]["atle"]
+    ov = atle["ovingar"]
+
+    # Tidlegare byte (v16/v18): nye øvingar inn, gamle id-ar merkte inaktiv.
+    sett_inn_framfor(ov, "atle-A-5-seteloft-med-manual-pa-hofta", {
+        "id": "atle-A-5-seteloft-pa-eitt-bein", "okt": "A", "nr": 5, "namn": "Seteløft på eitt bein",
+        "gruppe": None, "status": "Bytt frå seteløft med manual (22 kg × 20 var på taket)",
+        "korleis": "Rygg mot benk eller sofa, eitt bein i golvet, det andre løfta. Press hofta opp med hælen, klem setet, hald 2 s på toppen, senk kontrollert.",
+        "settRep": "3 × 10–12 per bein", "sets": 3, "setsMin": 3, "repMin": 10, "repMax": 12, "unit": "rep", "perSide": True,
+        "startKgTekst": "Kroppsvekt", "type": "kroppsvekt", "startKg": None,
+        "lett": "Vanleg seteløft med begge bein", "pauseTekst": "60 s", "pauseSek": 60,
+        "merknad": "Hald hofta i vater. Stopp når hofta er i linje – ikkje svai i korsryggen.",
+        "atvaring": False, "video": "seteloft_benk_eittbein",
+    })
+    merk_inaktiv(ov, "atle-A-5-seteloft-med-manual-pa-hofta", "Erstatta av seteløft på eitt bein denne blokka")
+
+    sett_inn_framfor(ov, "atle-A-7-baerehandle-farmer-carry", {
+        "id": "atle-A-7-pallof-press-med-strikk", "okt": "A", "nr": 7, "namn": "Pallof-press med strikk",
+        "gruppe": None, "status": "Ny – erstattar bærehandle denne blokka",
+        "korleis": "Stå sidelengs til feste for strikken, hald strikken inn mot brystet, press rett fram og hald 2 s utan å la overkroppen rotere, før tilbake kontrollert.",
+        "settRep": "3 × 10 per side", "sets": 3, "setsMin": 3, "repMin": 10, "repMax": 10, "unit": "rep", "perSide": True,
+        "startKgTekst": "Middels strikk", "type": "strikk", "startKg": None,
+        "lett": "Kortare eller lettare strikk, eller sitjande på benk", "pauseTekst": "45–60 s", "pauseSek": 60,
+        "merknad": "Trenar magen utan å belaste korsryggen.", "atvaring": False, "video": "pallof",
+    })
+    merk_inaktiv(ov, "atle-A-7-baerehandle-farmer-carry", "Pause denne blokka – ikkje med i nye økter")
+
+    sett_inn_framfor(ov, "atle-B-1-bakoverutfall-med-manualar", {
+        "id": "atle-B-1-step-up-pa-benk-med-manualar", "okt": "B", "nr": 1, "namn": "Step-up på benk med manualar",
+        "gruppe": None, "status": "Bytt frå bakoverutfall (stod stille på 9 kg × 8)",
+        "korleis": "Heile foten på benken, trø opp med framre bein utan å sparke frå med bakre, rett deg opp, gå sakte ned.",
+        "settRep": "3 × 8–10 per bein", "sets": 3, "setsMin": 3, "repMin": 8, "repMax": 10, "unit": "rep", "perSide": True,
+        "startKgTekst": "2 × 9 kg", "type": "manual", "startKg": 9.0, "targetKg": 9.0, "twoDumbbells": True,
+        "lett": "Utan vekt eller lågare steg", "pauseTekst": "90 s", "pauseSek": 90,
+        "merknad": "Benken må stå støtt. Overkroppen lang.", "atvaring": False, "video": "stepup_manual",
+    })
+    merk_inaktiv(ov, "atle-B-1-bakoverutfall-med-manualar", "Erstatta av step-up på benk med manualar denne blokka")
+
+    _, hammer = finn_oving(ov, "atle-B-9-hammercurl-valfri")
+    if hammer is None:
+        ov.append({
+            "id": "atle-B-9-hammercurl-valfri", "okt": "B", "nr": 9, "namn": "Hammercurl (valfri)",
+            "gruppe": None, "status": "Ny, valfri",
+            "korleis": "Stå eller sit med ryggstø, tomlane peikar opp, olbogane inntil kroppen, bøy armane og senk sakte utan å svinge.",
+            "settRep": "3 × 10–12", "sets": 3, "setsMin": 3, "repMin": 10, "repMax": 12, "unit": "rep", "perSide": False,
+            "startKgTekst": "2 × 9 kg", "type": "manual", "startKg": 9.0, "targetKg": 9.0, "twoDumbbells": True,
+            "lett": "Lettare manualar eller strikk-curl", "pauseTekst": "60 s", "pauseSek": 60,
+            "merknad": "Hopp over om det gjer vondt framme i skuldra, og spør legen først sidan skuldra er betent.",
+            "atvaring": False, "video": "hammercurl",
+        })
+    else:
+        hammer["settRep"] = "3 × 10–12"
+        hammer["sets"] = 3
+        hammer["setsMin"] = 3
+        hammer["repMin"] = 10
+        hammer["repMax"] = 12
+        hammer["startKgTekst"] = "2 × 9 kg"
+        hammer["pauseTekst"] = "60 s"
+        hammer["pauseSek"] = 60
+
+    # v19: dead bug ut av nye økter, ståande Pallof-press inn på B-7.
+    _, a7 = finn_oving(ov, "atle-A-7-pallof-press-med-strikk")
+    sett_inn_framfor(ov, "atle-B-7-dead-bug", {
+        "id": "atle-B-7-pallof-press-med-strikk", "okt": "B", "nr": 7,
+        "namn": "Ståande Pallof-press med strikk",
+        "gruppe": a7["gruppe"] if a7 else None,
+        "status": "Ny – erstattar dead bug denne blokka",
+        "korleis": a7["korleis"] if a7 else "Stå sidelengs til feste for strikken, hald strikken inn mot brystet, press rett fram og hald 2 s utan å la overkroppen rotere, før tilbake kontrollert.",
+        "settRep": a7["settRep"] if a7 else "3 × 10 per side",
+        "sets": a7["sets"] if a7 else 3, "setsMin": a7["setsMin"] if a7 else 3,
+        "repMin": a7["repMin"] if a7 else 10, "repMax": a7["repMax"] if a7 else 10,
+        "unit": a7["unit"] if a7 else "rep", "perSide": a7["perSide"] if a7 else True,
+        "startKgTekst": a7["startKgTekst"] if a7 else "Middels strikk",
+        "type": a7["type"] if a7 else "strikk", "startKg": a7["startKg"] if a7 else None,
+        "lett": a7["lett"] if a7 else "Kortare eller lettare strikk, eller sitjande på benk",
+        "pauseTekst": a7["pauseTekst"] if a7 else "45–60 s", "pauseSek": a7["pauseSek"] if a7 else 60,
+        "merknad": a7["merknad"] if a7 else "Trenar magen utan å belaste korsryggen.",
+        "atvaring": a7["atvaring"] if a7 else False, "video": "pallof",
+    })
+    merk_inaktiv(ov, "atle-B-7-dead-bug", "Erstatta av ståande Pallof-press med strikk denne blokka")
+
+    atle["notat"] = [n.replace("bird dog, sideplanke, dead bug", "bird dog, sideplanke, Pallof-press") for n in atle.get("notat", [])]
+    return data
+
+data = juster_program(data)
 if OFFENTLEG:
     for pp in data["personar"].values():
         pp.pop("startVekt", None)
